@@ -1,0 +1,210 @@
+
+/* Calculator page */
+
+.calculator-page {
+    min-height: 100vh;
+    background: #0b1220;
+    color: #f8fafc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+
+.calc-header {
+    height: 76px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.calc-brand {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.brand-icon {
+    color: #60a5fa;
+    margin-right: 8px;
+}
+
+.back-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+/* Main content */
+
+.calc-main {
+    max-width: 650px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+.calc-intro {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.calc-intro h1 {
+    font-size: 38px;
+    margin: 12px 0;
+    letter-spacing: -1.5px;
+}
+
+.calc-intro p {
+    color: #94a3b8;
+    font-size: 15px;
+}
+
+/* Calculator panel */
+
+.calc-card {
+    background: #172235;
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.3);
+}
+
+/* Display */
+
+.calc-display {
+    background: #0b1424;
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 15px;
+    padding: 22px;
+    min-height: 105px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.calc-previous {
+    color: #64748b;
+    font-size: 15px;
+    min-height: 22px;
+}
+
+.calc-current {
+    color: #ffffff;
+    font-size: 42px;
+    font-weight: 600;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* Keypad */
+
+.calc-keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.calc-btn {
+    min-height: 65px;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 13px;
+    background: #26364d;
+    color: #f8fafc;
+    font-size: 21px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.15s;
+}
+
+.calc-btn:hover {
+    background: #354a66;
+    transform: translateY(-2px);
+}
+
+.calc-btn:active {
+    transform: scale(0.96);
+}
+
+.calc-btn.utility {
+    background: #334155;
+    color: #93c5fd;
+}
+
+.calc-btn.operator {
+    background: #203c5c;
+    color: #60a5fa;
+}
+
+.calc-btn.equals {
+    background: #2563eb;
+    color: white;
+    grid-row: span 2;
+}
+
+.calc-btn.equals:hover {
+    background: #3b82f6;
+}
+
+.calc-btn.zero {
+    grid-column: span 2;
+}
+
+.calc-hint {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    margin: 22px 0 2px;
+}
+
+.calc-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 28px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 500px) {
+    .calc-header {
+        padding: 0 20px;
+    }
+
+    .calc-main {
+        margin: 40px auto;
+    }
+
+    .calc-intro h1 {
+        font-size: 32px;
+    }
+
+    .calc-card {
+        padding: 16px;
+    }
+
+    .calc-btn {
+        min-height: 58px;
+    }
+
+    .calc-current {
+        font-size: 34px;
+    }
+}
